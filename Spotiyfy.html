@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify</title>
+  <link rel="stylesheet" href="Spotify.css">
+</head>
+<body>
+  <!-- Навигация -->
+  <header>
+    <div class="logo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Spotify_logo_with_text.svg" alt="Spotify Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">Главный</a></li>
+        <li><a href="#about">О приложении</a></li>
+        <li><a href="#spotipremium">Premium</a></li>
+        <li><a href="#support">Поддержка</a></li>
+        <li><a href="#download">Скачать</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Главный -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Музыка всегда с вами</h1>
+      <p>Слушай любимые треки где угодно и когда угодно.</p>
+      <a href="#download" class="btn">Скачать Spotify</a>
+      <p class="tracks">🎵 более 50 млн треков</p>
+    </div>
+    <div class="hero-img">
+      <img src="assets/IMG_6952.PNG" alt="Spotify App">
+    </div>
+  </section>
+
+  <div class="marquee" aria-label="Сейчас в эфире: названия треков">
+     <div class="marquee__track">
+       <div class="marquee__item">Eminem — Lose Yourself</div>
+       <div class="marquee__item">Dua Lipa — Levitating</div>
+       <div class="marquee__item">The Weeknd — Blinding Lights</div>
+       <div class="marquee__item">Tame Impala — The Less I Know</div>
+       <div class="marquee__item">Billie Eilish — bad guy</div>
+       <div class="marquee__item">Coldplay — Viva La Vida</div>
+       <div class="marquee__item">Eminem — Lose Yourself</div>
+       <div class="marquee__item">Dua Lipa — Levitating</div>
+       <div class="marquee__item">The Weeknd — Blinding Lights</div>
+       <div class="marquee__item">Tame Impala — The Less I Know</div>
+       <div class="marquee__item">Billie Eilish — bad guy</div>
+       <div class="marquee__item">Coldplay — Viva La Vida</div>
+     </div>
+  </div>
+    
+  <section id="spotipremium" class="spotipremium">
+  <div class="premium-offer">
+    <div class="premium-logo">
+      <img src="https://developer-assets.spotifycdn.com/images/guidelines/design/icon4.svg" alt="Spotify Logo">
+      <span>Premium</span>
+    </div>
+    <h1>Слушайте музыку без ограничений.</h1>
+    <h2>Индивидуальная подписка Premium — попробуйте 1 месяц за 0 $</h2>
+    <div class="premium-buttons">
+      <a href="#" class="premium-btn primary">Получить 1 месяц на 0 $</a>
+      <a href="test.html" class="premium-btn secondary">Узнать больше</a>
+    </div>
+    <p class="premium-note">0 $ за 1 месяц, затем <strong>4,99 $</strong> в месяц. Только для новых пользователей.</p>
+  </div>
+  <div class="premium-covers">
+    <img src="assets/Изображение WhatsApp 2025-09-25 в 21.57.26_547fc31a.jpg" alt="cover">
+    <img src="assets/Изображение WhatsApp 2025-09-25 в 21.57.26_d0261648.jpg" alt="cover">
+    <img src="assets/Изображение WhatsApp 2025-09-25 в 21.57.26_717f4564.jpg" alt="cover">
+    <img src="assets/Изображение WhatsApp 2025-09-25 в 21.57.26_04a1bd13.jpg" alt="cover">  
+  </div>
+</section>
+      <!-- Поддержка -->
+  <section id="support" class="support">
+    <h2>Техническая поддержка</h2>
+    <p>Если у вас возникли вопросы или проблемы — свяжитесь с нами.</p>
+    <div class="support-container">
+      <div class="support-info">
+        <p>📧 Email: <a href="mailto:support@spotify.com">support@spotify.com</a></p>
+        <p>📞 Телефон: +77071877949</p>
+        <p>⏰ Время работы: Пн–Вс, 9:00 – 22:00</p>
+      </div>
+      <form class="support-form">
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="email" placeholder="Ваш email" required>
+        <textarea placeholder="Опишите проблему..." rows="4" required></textarea>
+        <button type="submit" class="btn">Отправить</button>
+      </form>
+    </div>
+  </section>
+
+<section id="about" class="about">
+    <h2>О Spotify</h2>
+    <ul>
+      <li>С помощью Spotify вы легко найдете подходящую музыку или подкаст для любого момента — на телефоне, компьютере, планшете и т. д.</li>
+      <li>На Spotify миллионы треков и эпизодов. Так что будь вы за рулем, на тренировке, на вечеринке или на отдыхе, подходящая музыка или подкаст всегда у вас под рукой.</li>
+      <li>Вы также можете просматривать коллекции друзей, художников и знаменитостей или создать радиостанцию и просто сидеть сложа руки.</li>
+      <li>Создавайте саундтреки для своей жизни вместе со Spotify. Подпишитесь или слушайте бесплатно.</li>
+    </ul>
+  </section>
+
+
+  <footer id="download">
+    <h2>Слушайте музыку на телефоне, планшете и компьютере</h2>
+    <div class="download-buttons">
+      <a href="https://apps.apple.com/app/spotify/id324684580" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/179/179309.png" alt="App Store">
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.spotify.music" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/888/888857.png" alt="Google Play">
+      </a>
+      <a href="https://www.microsoft.com/store/productId/9NCBCSZSJRSB" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732221.png" alt="Microsoft Store">
+      </a>
+    </div>
+  </footer>
+
+</body>
+</html>
